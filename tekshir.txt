@@ -1,0 +1,27 @@
+WebView: Mozilla/5.0 (Linux; Android 16; sdk_gphone64_x86_64 Build/BE2A.250530.026.F3; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/133.0.6943.137 Mobile Safari/537.36
+  OK   sahifa ochildi
+  OK   Firebase ilova ichida
+shrift: 1
+  OK   kirish oynasi
+  OK   Firebase javob beradi (yo‘q hisob rad etiladi)
+  OK   ekran chetlari (412,842,2.625,412)
+  OK   klaviatura maydonni to‘smaydi (842 -> 574)
+  OK   Orqaga: Xarajatdan Oylikka
+  OK   Orqaga: ilova yig‘ildi
+  OK   yig‘ilganda qulflandi
+  OK   ekran qulfi yo‘qligini biladi
+Pin set to '1234'
+  OK   PIN qo‘yilgach biladi
+  OK   to‘g‘ri PIN tasdiqlaydi (ha)
+  OK   bekor qilinsa ochilmaydi (yoq)
+Lock credential cleared
+  OK   Excel fayl saqlandi (✅ Telefonning “Yuklamalar” (Downloads) papkasiga saqlandi. Excel yoki Google Sheets’da ochasiz.)
+  OK   eslatma rejaga qo‘yildi
+Broadcasting: Intent { act=uz.oylikhisob.app.ESLAT flg=0x400000 cmp=uz.oylikhisob.app.tekshir/uz.oylikhisob.app.Eslatma }
+Broadcast completed: result=0
+  OK   xabarnoma chiqdi
+  OK   eslatma o‘chdi
+  OK   yuz kutubxonasi ochiladi (webgl)
+  OK   kamera ochiladi
+  OK   ilova yiqilmadi
+NATIJA: HAMMASI TO‘G‘RI

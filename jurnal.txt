@@ -1,0 +1,246 @@
+== Firebase va shrift
+24a1fd90a9424647636669f59013201ba385eff82a58f88c76a7d400d4d71139  app/src/main/assets/www/fb/firebase-app-compat.js
+277f6ef70525168247921e7a51fe995ecc66f9c3cf56c97f0d2bc262f74b5906  app/src/main/assets/www/fb/firebase-auth-compat.js
+274e3b01a7b86dc52441f9d0980ba765b7df6e5eff6e2d05a5ae62980140eca8  app/src/main/assets/www/fb/firebase-database-compat.js
+== Yuz tanish kutubxonasi
+face/LICENSE: OK
+face/dist/face-api.js: OK
+face/model/face_landmark_68_model-weights_manifest.json: OK
+face/model/face_landmark_68_model.bin: OK
+face/model/face_recognition_model-weights_manifest.json: OK
+face/model/face_recognition_model.bin: OK
+face/model/tiny_face_detector_model-weights_manifest.json: OK
+face/model/tiny_face_detector_model.bin: OK
+== Gradle
+/tmp/g.zip: OK
+yes: standard output: Broken pipe
+== APK
+
+Welcome to Gradle 8.14.3!
+
+Here are the highlights of this release:
+ - Java 24 support
+ - GraalVM Native Image toolchain selection
+ - Enhancements to test reporting
+ - Build Authoring improvements
+
+For more details see https://docs.gradle.org/8.14.3/release-notes.html
+
+To honour the JVM settings for this build a single-use Daemon process will be forked. For more on this, please refer to https://docs.gradle.org/8.14.3/userguide/gradle_daemon.html#sec:disabling_the_daemon in the Gradle documentation.
+Daemon will be stopped at the end of the build 
+> Task :app:preBuild UP-TO-DATE
+> Task :app:preSinovBuild UP-TO-DATE
+> Task :app:mergeSinovJniLibFolders
+> Task :app:mergeSinovNativeLibs NO-SOURCE
+> Task :app:stripSinovDebugSymbols NO-SOURCE
+> Task :app:extractSinovNativeSymbolTables NO-SOURCE
+> Task :app:mergeSinovNativeDebugMetadata NO-SOURCE
+> Task :app:checkSinovDuplicateClasses
+> Task :app:javaPreCompileSinov
+> Task :app:checkSinovAarMetadata
+> Task :app:processSinovNavigationResources
+> Task :app:generateSinovResValues
+> Task :app:compileSinovNavigationResources
+> Task :app:mapSinovSourceSetPaths
+> Task :app:generateSinovResources
+> Task :app:packageSinovResources
+> Task :app:mergeSinovResources
+> Task :app:createSinovCompatibleScreenManifests
+> Task :app:extractDeepLinksSinov
+> Task :app:parseSinovLocalResources
+> Task :app:processSinovMainManifest
+> Task :app:processSinovManifest
+> Task :app:desugarSinovFileDependencies
+> Task :app:mergeSinovStartupProfile
+> Task :app:processSinovManifestForPackage
+> Task :app:mergeExtDexSinov
+> Task :app:mergeSinovArtProfile
+> Task :app:mergeSinovShaders
+> Task :app:compileSinovShaders NO-SOURCE
+> Task :app:generateSinovAssets UP-TO-DATE
+> Task :app:mergeSinovAssets
+> Task :app:extractSinovVersionControlInfo
+> Task :app:processSinovJavaRes NO-SOURCE
+> Task :app:collectSinovDependencies
+> Task :app:processSinovResources
+> Task :app:mergeSinovJavaResource
+> Task :app:sdkSinovDependencyData
+> Task :app:compressSinovAssets
+
+> Task :app:compileSinovJavaWithJavac
+Note: /home/runner/work/OylikHisob/OylikHisob/l/app/src/main/java/uz/oylikhisob/app/MainActivity.java uses or overrides a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+
+> Task :app:dexBuilderSinov
+> Task :app:mergeSinovGlobalSynthetics
+> Task :app:validateSigningSinov
+> Task :app:writeSinovAppMetadata
+> Task :app:writeSinovSigningConfigVersions
+> Task :app:optimizeSinovResources
+> Task :app:mergeDexSinov
+> Task :app:compileSinovArtProfile
+> Task :app:packageSinov
+> Task :app:createSinovApkListingFileRedirect
+> Task :app:assembleSinov
+
+[Incubating] Problems report is available at: file:///home/runner/work/OylikHisob/OylikHisob/l/build/reports/problems/problems-report.html
+
+Deprecated Gradle features were used in this build, making it incompatible with Gradle 9.0.
+
+You can use '--warning-mode all' to show the individual deprecation warnings and determine if they come from your own scripts or plugins.
+
+For more on this, please refer to https://docs.gradle.org/8.14.3/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.
+
+BUILD SUCCESSFUL in 40s
+40 actionable tasks: 40 executed
+package: name='uz.oylikhisob.app.sinov' versionCode='3' versionName='1.0.3' platformBuildVersionName='16' platformBuildVersionCode='36' compileSdkVersion='36' compileSdkVersionCodename='16'
+targetSdkVersion:'36'
+uses-permission: name='android.permission.INTERNET'
+uses-permission: name='android.permission.CAMERA'
+uses-permission: name='android.permission.USE_BIOMETRIC'
+uses-permission: name='android.permission.POST_NOTIFICATIONS'
+uses-permission: name='android.permission.RECEIVE_BOOT_COMPLETED'
+application-label:'Oylik hisob sinov'
+Signer #1 certificate DN: CN=Oylik hisob sinov
+Signer #1 certificate SHA-256 digest: a8943598ff6a4077c8e3a978c4683dfcacc0708466226255ae9890117e52560d
+Signer #1 certificate SHA-1 digest: 90d604d7f146770cfcacc6ebb2e16ecc0873b90c
+Signer #1 certificate MD5 digest: 022445039bbca8c5f4fee42b70936322
+-rw-r--r-- 1 runner runner 5159522 Dec 28 18:19 /tmp/OylikHisob.apk
+== Havola
+APK tayyor: https://github.com/ibragimovich-3303/OylikHisob/releases/download/sinov/OylikHisob.apk
+== Sun'iy telefonda tekshirish (APK allaqachon tayyor, bu qism xato bersa ham zarari yo'q)
+To honour the JVM settings for this build a single-use Daemon process will be forked. For more on this, please refer to https://docs.gradle.org/8.14.3/userguide/gradle_daemon.html#sec:disabling_the_daemon in the Gradle documentation.
+Daemon will be stopped at the end of the build 
+> Task :app:preBuild UP-TO-DATE
+> Task :app:preTekshirBuild UP-TO-DATE
+> Task :app:mergeTekshirNativeDebugMetadata NO-SOURCE
+> Task :app:javaPreCompileTekshir
+> Task :app:checkTekshirAarMetadata
+> Task :app:processTekshirNavigationResources
+> Task :app:generateTekshirResValues
+> Task :app:compileTekshirNavigationResources
+> Task :app:mapTekshirSourceSetPaths
+> Task :app:generateTekshirResources
+> Task :app:packageTekshirResources
+> Task :app:createTekshirCompatibleScreenManifests
+> Task :app:extractDeepLinksTekshir
+> Task :app:processTekshirMainManifest
+> Task :app:parseTekshirLocalResources
+> Task :app:mergeTekshirResources
+> Task :app:processTekshirManifest
+> Task :app:mergeTekshirShaders
+> Task :app:processTekshirManifestForPackage
+> Task :app:compileTekshirShaders NO-SOURCE
+> Task :app:generateTekshirAssets UP-TO-DATE
+> Task :app:mergeTekshirAssets
+> Task :app:checkTekshirDuplicateClasses
+> Task :app:desugarTekshirFileDependencies
+> Task :app:processTekshirResources
+> Task :app:mergeExtDexTekshir
+> Task :app:compressTekshirAssets
+
+> Task :app:compileTekshirJavaWithJavac
+Note: /home/runner/work/OylikHisob/OylikHisob/l/app/src/main/java/uz/oylikhisob/app/MainActivity.java uses or overrides a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+
+> Task :app:mergeLibDexTekshir
+> Task :app:dexBuilderTekshir
+> Task :app:processTekshirJavaRes NO-SOURCE
+> Task :app:mergeTekshirGlobalSynthetics
+> Task :app:mergeTekshirJniLibFolders
+> Task :app:mergeTekshirNativeLibs NO-SOURCE
+> Task :app:stripTekshirDebugSymbols NO-SOURCE
+> Task :app:validateSigningTekshir
+> Task :app:writeTekshirAppMetadata
+> Task :app:writeTekshirSigningConfigVersions
+> Task :app:mergeTekshirJavaResource
+> Task :app:mergeProjectDexTekshir
+> Task :app:packageTekshir
+> Task :app:createTekshirApkListingFileRedirect
+> Task :app:assembleTekshir
+
+[Incubating] Problems report is available at: file:///home/runner/work/OylikHisob/OylikHisob/l/build/reports/problems/problems-report.html
+
+Deprecated Gradle features were used in this build, making it incompatible with Gradle 9.0.
+
+You can use '--warning-mode all' to show the individual deprecation warnings and determine if they come from your own scripts or plugins.
+
+For more on this, please refer to https://docs.gradle.org/8.14.3/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.
+
+BUILD SUCCESSFUL in 13s
+34 actionable tasks: 34 executed
++ A=/home/runner/work/OylikHisob/OylikHisob/l/app/build/outputs/apk/tekshir/app-tekshir.apk
++ N=/tmp/tmp.e5wcyqBh6B
+++ dirname /home/runner/work/OylikHisob/OylikHisob/l/tekshir.sh
++ cd /home/runner/work/OylikHisob/OylikHisob/l
++ echo 'KERNEL=="kvm", GROUP="kvm", MODE="0666", OPTIONS+="static_node=kvm"'
++ sudo tee /etc/udev/rules.d/99-kvm4all.rules
+KERNEL=="kvm", GROUP="kvm", MODE="0666", OPTIONS+="static_node=kvm"
++ sudo udevadm control --reload-rules
++ sudo udevadm trigger --name-match=kvm
++ sleep 2
++ ls -l /dev/kvm
+crw-rw-rw- 1 root kvm 10, 232 Dec 28 18:20 /dev/kvm
++ export ANDROID_AVD_HOME=/home/runner/.android/avd
++ ANDROID_AVD_HOME=/home/runner/.android/avd
++ mkdir -p /home/runner/.android/avd
++ IMG='system-images;android-36;google_apis;x86_64'
++ yes
++ sdkmanager emulator platform-tools 'system-images;android-36;google_apis;x86_64'
+yes: standard output: Broken pipe
++ true
++ echo no
++ avdmanager create avd -f -n t -k 'system-images;android-36;google_apis;x86_64' -d pixel_6
+Loading local repository...                                                     [=========                              ] 25% Loading local repository...       Auto-selecting single ABI x86_64
++ E=3153
++ emulator -avd t -no-window -gpu swiftshader_indirect -no-snapshot -noaudio -no-boot-anim -camera-front emulated -memory 3072
++ set +x
+* daemon not running; starting now at tcp:5037
+* daemon started successfully
++ adb root
+adb: unable to connect for root: closed
++ sleep 3
++ adb wait-for-device
++ adb shell settings put global window_animation_scale 0
++ adb shell input keyevent 82
++ adb install -r /home/runner/work/OylikHisob/OylikHisob/l/app/build/outputs/apk/tekshir/app-tekshir.apk
+Performing Streamed Install
+Success
++ pip install -q websocket-client --break-system-packages
++ adb logcat -c
++ tee /tmp/tmp.e5wcyqBh6B/tekshir.txt
++ timeout 600 python3 tekshir.py /tmp/tmp.e5wcyqBh6B
+WebView: Mozilla/5.0 (Linux; Android 16; sdk_gphone64_x86_64 Build/BE2A.250530.026.F3; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/133.0.6943.137 Mobile Safari/537.36
+  OK   sahifa ochildi
+  OK   Firebase ilova ichida
+shrift: 1
+  OK   kirish oynasi
+  OK   Firebase javob beradi (yo‘q hisob rad etiladi)
+  OK   ekran chetlari (412,842,2.625,412)
+  OK   klaviatura maydonni to‘smaydi (842 -> 574)
+  OK   Orqaga: Xarajatdan Oylikka
+  OK   Orqaga: ilova yig‘ildi
+  OK   yig‘ilganda qulflandi
+  OK   ekran qulfi yo‘qligini biladi
+Pin set to '1234'
+  OK   PIN qo‘yilgach biladi
+  OK   to‘g‘ri PIN tasdiqlaydi (ha)
+  OK   bekor qilinsa ochilmaydi (yoq)
+Lock credential cleared
+  OK   Excel fayl saqlandi (✅ Telefonning “Yuklamalar” (Downloads) papkasiga saqlandi. Excel yoki Google Sheets’da ochasiz.)
+  OK   eslatma rejaga qo‘yildi
+Broadcasting: Intent { act=uz.oylikhisob.app.ESLAT flg=0x400000 cmp=uz.oylikhisob.app.tekshir/uz.oylikhisob.app.Eslatma }
+Broadcast completed: result=0
+  OK   xabarnoma chiqdi
+  OK   eslatma o‘chdi
+  OK   yuz kutubxonasi ochiladi (webgl)
+  OK   kamera ochiladi
+  OK   ilova yiqilmadi
+NATIJA: HAMMASI TO‘G‘RI
++ adb logcat -d
++ tail -n 120
++ grep -E 'AndroidRuntime|FATAL|oylikhisob|chromium'
++ adb emu kill
+OK: killing emulator, bye bye
+OK
+tekshirish kodi: 0
