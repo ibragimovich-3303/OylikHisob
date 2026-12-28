@@ -1,0 +1,17 @@
+name: APK
+on: [push, workflow_dispatch]
+permissions:
+  contents: write
+jobs:
+  apk:
+    runs-on: ubuntu-latest
+    timeout-minutes: 50
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - run: |
+          git clone -q "https://x-access-token:$GH_TOKEN@github.com/$GITHUB_REPOSITORY" r && cd r
+          z=$(git log --format= --name-only --diff-filter=AM | grep -m1 'zip$' || true)
+          [ -n "$z" ] || exit 0
+          unzip -q -o "$z" -d ../l
+          bash ../l/yigish.sh
